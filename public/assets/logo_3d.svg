@@ -1,0 +1,10 @@
+<svg width="260" height="260" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g3d" x1="0" x2="1">
+      <stop offset="0%" stop-color="#7B4BFF" />
+      <stop offset="100%" stop-color="#3DA9FF" />
+    </linearGradient>
+  </defs>
+  <rect width="260" height="260" rx="32" fill="#fff" />
+  <circle cx="130" cy="108" r="66" stroke="url(#g3d)" stroke-width="14" fill="#fff" />
+</svg>

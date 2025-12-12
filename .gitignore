@@ -1,0 +1,26 @@
+# environment / secrets
+.env
+.env.local
+
+# python venvs
+.venv/
+venv/
+env/
+
+# node / build
+node_modules/
+dist/
+build/
+
+# data / models / artifacts (uncomment if you want to keep them out)
+# data/
+# models/
+# processed/
+
+# caches / misc
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
